@@ -1,0 +1,277 @@
+/* Dashboard Moderno 2024 - Navbar Horizontal */
+
+/* Reset y base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body,
+html {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    background: #f8fafc;
+    min-height: 100vh;
+}
+
+/* Layout principal */
+.layout-wrapper {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ========== NAVBAR HORIZONTAL ========== */
+.navbar {
+    background: linear-gradient(135deg, #1e293b 0%, #334155 100%);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+}
+
+.navbar-brand h3 {
+    color: #38bdf8;
+    font-size: 1.5rem;
+    font-weight: 800;
+    letter-spacing: 1px;
+    margin: 0;
+    padding: 1rem 0;
+    text-shadow: 0 0 10px rgba(56, 189, 248, 0.5);
+}
+
+.navbar-menu {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+/* Menubar de PrimeFaces personalizado */
+.ui-menubar {
+    background: transparent !important;
+    border: none !important;
+    padding: 0.5rem 0 !important;
+}
+
+.ui-menubar .ui-menuitem-link {
+    color: rgba(255, 255, 255, 0.9) !important;
+    padding: 0.75rem 1.5rem !important;
+    border-radius: 8px !important;
+    transition: all 0.3s ease !important;
+    font-weight: 500 !important;
+}
+
+.ui-menubar .ui-menuitem-link:hover {
+    background: rgba(56, 189, 248, 0.2) !important;
+    color: white !important;
+    transform: translateY(-2px);
+}
+
+.ui-menubar .ui-menuitem-icon {
+    color: #38bdf8 !important;
+    margin-right: 0.5rem !important;
+}
+
+/* Submenús desplegables */
+.ui-menu-child {
+    background: white !important;
+    border-radius: 12px !important;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15) !important;
+    border: 1px solid #e2e8f0 !important;
+    margin-top: 0.5rem !important;
+}
+
+.ui-menu-child .ui-menuitem-link {
+    color: #334155 !important;
+    padding: 0.75rem 1.25rem !important;
+}
+
+.ui-menu-child .ui-menuitem-link:hover {
+    background: linear-gradient(135deg, #f1f5f9 0%, #e2e8f0 100%) !important;
+    color: #1e293b !important;
+}
+
+.navbar-actions .ui-button {
+    background: rgba(239, 68, 68, 0.1) !important;
+    color: #fca5a5 !important;
+    border: 2px solid rgba(239, 68, 68, 0.3) !important;
+    padding: 0.5rem 1.25rem !important;
+    border-radius: 8px !important;
+    font-weight: 600 !important;
+    transition: all 0.3s ease !important;
+}
+
+.navbar-actions .ui-button:hover {
+    background: rgba(239, 68, 68, 0.2) !important;
+    border-color: #ef4444 !important;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(239, 68, 68, 0.3) !important;
+}
+
+/* ========== CONTENIDO PRINCIPAL ========== */
+.main-content {
+    flex: 1;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 3rem 2rem;
+    width: 100%;
+}
+
+.welcome-section {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.welcome-section h1 {
+    font-size: 3rem;
+    font-weight: 800;
+    background: linear-gradient(135deg, #1e293b 0%, #38bdf8 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 0.5rem;
+}
+
+.welcome-section .subtitle {
+    font-size: 1.25rem;
+    color: #64748b;
+    font-weight: 500;
+}
+
+/* Grid de cards */
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: 2rem;
+}
+
+/* Cards mejorados */
+.info-card {
+    border-radius: 20px !important;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08) !important;
+    border: 1px solid #e2e8f0 !important;
+    transition: all 0.3s ease !important;
+    overflow: hidden !important;
+}
+
+.info-card:hover {
+    transform: translateY(-8px) !important;
+    box-shadow: 0 12px 40px rgba(56, 189, 248, 0.2) !important;
+}
+
+.info-card .ui-card-title {
+    font-size: 1.5rem !important;
+    font-weight: 700 !important;
+    color: #1e293b !important;
+    padding-bottom: 1rem !important;
+    border-bottom: 2px solid #38bdf8 !important;
+    margin-bottom: 1.5rem !important;
+}
+
+.card-content {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.info-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    padding: 1rem;
+    background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
+    border-radius: 12px;
+}
+
+.info-item i {
+    font-size: 2rem;
+    color: #38bdf8;
+    min-width: 40px;
+}
+
+.info-item strong {
+    display: block;
+    color: #1e293b;
+    font-size: 1.1rem;
+    margin-bottom: 0.25rem;
+}
+
+.info-item p {
+    color: #64748b;
+    margin: 0;
+    font-size: 0.95rem;
+}
+
+/* Botones de acceso rápido */
+.quick-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.quick-btn {
+    width: 100% !important;
+    background: linear-gradient(135deg, #38bdf8 0%, #0ea5e9 100%) !important;
+    border: none !important;
+    padding: 1rem !important;
+    border-radius: 12px !important;
+    font-weight: 600 !important;
+    font-size: 1.05rem !important;
+    transition: all 0.3s ease !important;
+}
+
+.quick-btn:hover {
+    transform: translateX(8px) !important;
+    box-shadow: 0 4px 16px rgba(56, 189, 248, 0.4) !important;
+}
+
+/* Animaciones */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.main-content {
+    animation: fadeInUp 0.6s ease-out;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .navbar-container {
+        flex-direction: column;
+        padding: 1rem;
+    }
+
+    .navbar-brand h3 {
+        padding: 0.5rem 0;
+    }
+
+    .navbar-menu {
+        width: 100%;
+    }
+
+    .welcome-section h1 {
+        font-size: 2rem;
+    }
+
+    .cards-grid {
+        grid-template-columns: 1fr;
+    }
+}

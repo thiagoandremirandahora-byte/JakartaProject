@@ -1,0 +1,188 @@
+/* Estilos mejorados para páginas de gestión (Grupos, Unidades, Materiales) */
+
+/* Fondo con gradiente */
+body,
+html {
+    background: linear-gradient(135deg, #f1f5f9 0%, #e2e8f0 100%) !important;
+    min-height: 100vh !important;
+    padding: 30px !important;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+body {
+    animation: fadeIn 0.5s ease-out;
+}
+
+/* Título con gradiente */
+h1 {
+    color: #1e293b !important;
+    font-size: 2.2rem !important;
+    font-weight: 800 !important;
+    margin: 0 0 25px 0 !important;
+    background: linear-gradient(135deg, #1e293b 0%, #38bdf8 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* Botones mejorados */
+.ui-button {
+    transition: all 0.3s ease !important;
+    border-radius: 10px !important;
+    font-weight: 600 !important;
+    padding: 10px 20px !important;
+}
+
+.ui-button:hover {
+    transform: translateY(-2px) !important;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15) !important;
+}
+
+/* Bot\u00f3n volver */
+.ui-button[value="Volver"] {
+    background: linear-gradient(135deg, #64748b 0%, #475569 100%) !important;
+    border: none !important;
+}
+
+/* Bot\u00f3n Nuevo */
+.ui-button[value="Nuevo"],
+.ui-button[value="Nuevo Material"] {
+    background: linear-gradient(135deg, #38bdf8 0%, #0ea5e9 100%) !important;
+    border: none !important;
+    margin-bottom: 15px !important;
+}
+
+/* Tabla mejorada */
+.ui-datatable {
+    border-radius: 16px !important;
+    overflow: hidden !important;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1) !important;
+    background: white !important;
+}
+
+.ui-datatable thead th {
+    background: linear-gradient(135deg, #1e293b 0%, #334155 100%) !important;
+    color: white !important;
+    font-weight: 700 !important;
+    padding: 16px !important;
+    border: none !important;
+    font-size: 1.05rem !important;
+}
+
+.ui-datatable tbody tr {
+    transition: all 0.3s ease !important;
+    border-bottom: 1px solid #e2e8f0 !important;
+}
+
+.ui-datatable tbody tr:hover {
+    background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%) !important;
+    transform: scale(1.01) !important;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08) !important;
+}
+
+.ui-datatable tbody td {
+    padding: 14px !important;
+    color: #475569 !important;
+    font-size: 1rem !important;
+}
+
+/* Botones de acci\u00f3n en tabla */
+.ui-button.ui-button-icon-only {
+    border-radius: 50% !important;
+    width: 40px !important;
+    height: 40px !important;
+    margin: 0 5px !important;
+}
+
+.ui-button-info {
+    background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%) !important;
+    border: none !important;
+}
+
+.ui-button-warning {
+    background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%) !important;
+    border: none !important;
+}
+
+.ui-button-danger {
+    background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%) !important;
+    border: none !important;
+}
+
+/* Di\u00e1logos mejorados */
+.ui-dialog {
+    border-radius: 16px !important;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3) !important;
+    border: 2px solid rgba(56, 189, 248, 0.3) !important;
+}
+
+.ui-dialog-titlebar {
+    background: linear-gradient(135deg, #1e293b 0%, #334155 100%) !important;
+    color: white !important;
+    border-radius: 14px 14px 0 0 !important;
+    padding: 16px 20px !important;
+    font-weight: 700 !important;
+    font-size: 1.2rem !important;
+}
+
+.ui-dialog-content {
+    padding: 25px !important;
+    background: white !important;
+}
+
+.ui-dialog-footer {
+    background: #f8fafc !important;
+    padding: 15px 20px !important;
+    border-top: 2px solid #e2e8f0 !important;
+}
+
+/* Forms */
+.ui-panelgrid td {
+    padding: 12px !important;
+    border: none !important;
+}
+
+.ui-outputlabel {
+    color: #334155 !important;
+    font-weight: 600 !important;
+    font-size: 1.05rem !important;
+}
+
+/* Inputs mejorados */
+.ui-inputtext,
+.ui-selectonemenu {
+    border: 2px solid #e2e8f0 !important;
+    border-radius: 10px !important;
+    padding: 10px 14px !important;
+    transition: all 0.3s ease !important;
+    font-size: 1rem !important;
+}
+
+.ui-inputtext:focus,
+.ui-selectonemenu:focus {
+    border-color: #38bdf8 !important;
+    box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.1) !important;
+    outline: none !important;
+}
+
+/* Growl */
+.ui-growl {
+    top: 80px !important;
+    right: 20px !important;
+}
+
+.ui-growl-item {
+    border-radius: 12px !important;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15) !important;
+}

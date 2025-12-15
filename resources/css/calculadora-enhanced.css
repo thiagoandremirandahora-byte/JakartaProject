@@ -1,0 +1,215 @@
+/* Calculadora Moderna - Márgenes corregidos */
+
+/* Contenedor ajustado */
+body,
+html {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes pulse {
+
+    0%,
+    100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.05);
+    }
+}
+
+body {
+    animation: slideDown 0.5s ease-out;
+    padding: 20px;
+}
+
+/* Wrapper principal */
+.calculator-wrapper {
+    width: 100%;
+    max-width: 480px;
+    margin: 0 auto;
+}
+
+/* Botón volver mejorado */
+.ui-button {
+    transition: all 0.3s ease !important;
+    margin-bottom: 20px !important;
+    background: rgba(255, 255, 255, 0.2) !important;
+    border: 2px solid rgba(255, 255, 255, 0.3) !important;
+    backdrop-filter: blur(10px) !important;
+    color: white !important;
+    font-weight: 600 !important;
+}
+
+.ui-button:hover {
+    background: rgba(255, 255, 255, 0.3) !important;
+    transform: translateY(-2px) !important;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2) !important;
+}
+
+/* Glassmorphism card */
+.ui-card {
+    background: rgba(255, 255, 255, 0.15) !important;
+    backdrop-filter: blur(20px) !important;
+    border-radius: 24px !important;
+    border: 2px solid rgba(255, 255, 255, 0.2) !important;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3) !important;
+}
+
+.ui-card .ui-card-body {
+    padding: 2rem !important;
+}
+
+.ui-card-title {
+    color: white !important;
+    font-size: 2rem !important;
+    font-weight: 800 !important;
+    text-align: center !important;
+    margin-bottom: 25px !important;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.3) !important;
+}
+
+/* PanelGrid sin márgenes excesivos */
+.ui-panelgrid {
+    width: 100% !important;
+    background: transparent !important;
+    border: none !important;
+}
+
+.ui-panelgrid td {
+    padding: 10px !important;
+    border: none !important;
+}
+
+/* Labels */
+.ui-outputlabel {
+    color: #1e293b;
+    font-weight: 600 !important;
+    font-size: 1.1rem !important;
+}
+
+/* Inputs modernos */
+.ui-inputnumber {
+    width: 100% !important;
+}
+
+.ui-inputnumber input {
+    background: rgba(255, 255, 255, 0.9) !important;
+    border: 2px solid rgba(255, 255, 255, 0.3) !important;
+    border-radius: 12px !important;
+    padding: 12px 16px !important;
+    font-size: 1.1rem !important;
+    color: #1e293b !important;
+    font-weight: 600 !important;
+    transition: all 0.3s ease !important;
+    width: 100% !important;
+}
+
+.ui-inputnumber input:focus {
+    background: white !important;
+    border-color: #38bdf8 !important;
+    box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.2) !important;
+    outline: none !important;
+}
+
+/* Resultado destacado */
+.ui-panelgrid h\:outputText,
+h\:outputText {
+    color: #1e293b !important;
+    font-weight: 800 !important;
+    font-size: 2.5rem !important;
+    text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.4) !important;
+    display: block !important;
+    text-align: center !important;
+}
+
+/* Separador */
+.ui-separator {
+    background: rgba(255, 255, 255, 0.3) !important;
+    margin: 20px 0 !important;
+    height: 2px !important;
+}
+
+/* Contenedor de botones con márgenes corregidos */
+div[style*="display: flex"] {
+    margin-top: 0 !important;
+    gap: 12px !important;
+    justify-content: center !important;
+    flex-wrap: wrap !important;
+}
+
+/* Botones circulares con gradientes */
+.ui-commandbutton {
+    border: none !important;
+    border-radius: 50% !important;
+    width: 65px !important;
+    height: 65px !important;
+    font-size: 1.75rem !important;
+    font-weight: 800 !important;
+    transition: all 0.3s ease !important;
+    margin: 0 !important;
+}
+
+/* Botón suma (rosa) */
+.ui-commandbutton:not(.ui-button-secondary):not(.ui-button-success):not(.ui-button-warning) {
+    background: linear-gradient(135deg, #ec4899 0%, #be185d 100%) !important;
+    box-shadow: 0 4px 15px rgba(236, 72, 153, 0.4) !important;
+}
+
+/* Botón resta (púrpura) */
+.ui-button-secondary {
+    background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%) !important;
+    box-shadow: 0 4px 15px rgba(99, 102, 241, 0.4) !important;
+}
+
+/* Botón multiplicación (verde) */
+.ui-button-success {
+    background: linear-gradient(135deg, #10b981 0%, #059669 100%) !important;
+    box-shadow: 0 4px 15px rgba(16, 185, 129, 0.4) !important;
+}
+
+/* Botón división (naranja) */
+.ui-button-warning {
+    background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%) !important;
+    box-shadow: 0 4px 15px rgba(245, 158, 11, 0.4) !important;
+}
+
+.ui-commandbutton:hover {
+    transform: translateY(-3px) scale(1.1) !important;
+}
+
+.ui-commandbutton:active {
+    transform: scale(0.95) !important;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+    .ui-commandbutton {
+        width: 55px !important;
+        height: 55px !important;
+        font-size: 1.5rem !important;
+    }
+
+    .ui-card-title {
+        font-size: 1.5rem !important;
+    }
+}
